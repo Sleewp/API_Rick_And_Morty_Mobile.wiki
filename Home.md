@@ -16,3 +16,6 @@ O aplicativo tem como objetivo oferecer uma navegação fluida, intuitiva e dive
 
 ## Sumário
 
+1. [Protótipo](https://github.com/Sleewp/API_Rick_And_Morty_Mobile/wiki/1.-Protótipo)<br>
+
+2. [Análise da API](https://github.com/Sleewp/API_Rick_And_Morty_Mobile/wiki/2.-Análise-da-API)<br>
