@@ -7,7 +7,7 @@
 - Guilherme Henrique
 
 ## Resumo da Aplicação:
- - O aplicativo mobile Tomb Raider, é uma aplicação simples e intuitiva que visa compartilhar algumas informações do jogo Tomb Raider, como seu elenco, informações técnicas de lançamento e imagens do jogo. A aplicação apresentará essas informações através de um carrossel de imagens. A mesma também possui uma tela inicial que contém um resumo do jogo e botões que levam para cada tela ou caso o usuário queira sair da aplicação ou entrar no site da Crystal Dynamics.
+ - O aplicativo mobile R&M, é uma aplicação simples e intuitiva que visa compartilhar algumas informações da série Rick and Morty, como informações de cada personagem e locais diversos presentes na série. A aplicação apresentará essas informações através de cards com imagens, ícones e textos. Possui uma tela inicial que contém os botões que redirecionam o usuário para a tela com as informações requisitadas.
 
 ## Estrutura do Documento
 
