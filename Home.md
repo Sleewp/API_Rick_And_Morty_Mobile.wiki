@@ -2,11 +2,11 @@
 
 - Desenvolver o protótipo e o produto final de um aplicativo mobile utilizando integração com uma API, proposto pela Prof. Aline F. Brito do 3° MTEC em Desenvolvimento de Jogos Digitais, 2025.
 
-## Dupla:
+## Dupla
 - Kauan Merida
 - Guilherme Henrique
 
-## Resumo da Aplicação:
+## Resumo da Aplicação
  - O aplicativo mobile R&M, é uma aplicação simples e intuitiva que visa compartilhar algumas informações da série Rick and Morty, como informações de cada personagem e locais diversos presentes na série. A aplicação apresentará essas informações através de cards com imagens, ícones e textos. Possui uma tela inicial que contém os botões que redirecionam o usuário para a tela com as informações requisitadas.
 
 ## Estrutura do Documento
