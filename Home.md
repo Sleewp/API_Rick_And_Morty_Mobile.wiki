@@ -7,7 +7,8 @@
 - Guilherme Henrique
 
 ## Resumo da Aplicação
- - O aplicativo mobile R&M, é uma aplicação simples e intuitiva que visa compartilhar algumas informações da série Rick and Morty, como informações de cada personagem e locais diversos presentes na série. A aplicação apresentará essas informações através de cards com imagens, ícones e textos. Possui uma tela inicial que contém os botões que redirecionam o usuário para a tela com as informações requisitadas.
+ - O R&M App é uma aplicação mobile informativa e interativa que consome dados da Rick and Morty API, apresentando de forma visual e organizada informações sobre os personagens, locais e universo da série Rick and Morty.
+O aplicativo tem como objetivo oferecer uma navegação fluida, intuitiva e divertida, mantendo a identidade visual da série.
 
 ## Estrutura do Documento
 
